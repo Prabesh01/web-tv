@@ -1,0 +1,9 @@
+services:
+  tv-proxy:
+    build: .
+    container_name: tv-proxy
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - ./tv_proxy.py:/app/tv_proxy.py:ro
+      - ./playlist.m3u:/app/playlist.m3u:ro

@@ -1,9 +1,9 @@
 services:
-  tv-proxy:
-    build: .
+  app:
+    image: ghcr.io/prabesh01/tivi:latest
     container_name: tv-proxy
-    network_mode: host
+    ports:
+      - "127.00.1:8080:8080"
     restart: unless-stopped
     volumes:
-      - ./tv_proxy.py:/app/tv_proxy.py:ro
       - ./playlist.m3u:/app/playlist.m3u:ro

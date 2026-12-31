@@ -1,0 +1,5 @@
+- name: tivi
+  repo: git@github.com:Prabesh01/web-tv.git
+  server: stock
+  domains:
+     - 8000:tivi.prax.to:7141

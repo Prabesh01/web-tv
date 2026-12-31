@@ -3,7 +3,7 @@ services:
     image: ghcr.io/prabesh01/tivi:latest
     container_name: tv-proxy
     ports:
-      - "127.00.1:8080:8080"
+      - "127.0.0.1:7141:8080"
     restart: unless-stopped
     volumes:
       - ./playlist.m3u:/app/playlist.m3u:ro

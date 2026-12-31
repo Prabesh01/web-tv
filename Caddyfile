@@ -1,0 +1,3 @@
+http://tivi.prax.to, https://tivi.prax.to {
+    reverse_proxy localhost:7141
+}
